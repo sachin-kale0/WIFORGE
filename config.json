@@ -1,0 +1,7 @@
+{
+  "tool_name": "WIFORGE",
+  "version": "1.0.0",
+  "discovery_timeout": 12,
+  "default_export_dir": "reports",
+  "log_level": "INFO"
+}

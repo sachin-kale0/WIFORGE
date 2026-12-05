@@ -1,0 +1,1 @@
+The included synthetic_demo.pcap is generated locally by tools/generate_sample_pcap.py. It contains fictional Ethernet/IP/UDP metadata only; it is not a wireless capture and contains no real credentials or user traffic.
